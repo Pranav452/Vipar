@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { logout } from "@/app/login/actions"
 import { AnimatedThemeToggle } from "@/components/theme-toggle"
+import { PoweredByNeev } from "@/components/powered-by-neev"
 import { getSession } from "@/lib/auth"
 import { fmtDate } from "@/lib/stats"
 import { loadDataset } from "@/lib/store"
@@ -27,6 +28,8 @@ export async function SiteHeader() {
               <span className="text-[10px] tracking-widest text-muted-foreground uppercase">Managed by LINKS</span>
             </span>
           </Link>
+
+          <PoweredByNeev />
 
           {session && (
             <nav className="hidden items-center gap-1 md:flex">
