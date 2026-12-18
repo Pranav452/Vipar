@@ -4,6 +4,7 @@ import Link from "next/link"
 import { ShieldCheck } from "lucide-react"
 
 import { Card } from "@/components/ui/card"
+import { PoweredByNeev } from "@/components/powered-by-neev"
 import { LoginForm } from "./login-form"
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default async function LoginPage({
           <span className="flex h-10 items-center rounded-lg bg-white px-3">
             <Image src="/links-logo.png" alt="LINKS" width={80} height={32} className="h-6 w-auto" priority />
           </span>
+          <PoweredByNeev />
           <div className="flex flex-col gap-1">
             <h1 className="text-lg font-semibold tracking-tight">VIPAR client portal</h1>
             <p className="text-xs text-muted-foreground">
